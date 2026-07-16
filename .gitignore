@@ -3,6 +3,10 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+output/
+.DS_Store
+*.pdf
+
 # C extensions
 *.so
 
